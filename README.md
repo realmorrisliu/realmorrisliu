@@ -12,9 +12,7 @@ I like turning complex ideas into practical, type-safe, and composable projects.
 
 ## 🔭 Current Focus
 
-- Building [Slowpage](https://github.com/thinksmart-systems/slowpage), an agent-native PDF and EPUB reader for macOS
-- Building [Alan](https://github.com/thinksmart-systems/alan): Everything is a file. Even an agent. A programmable personal computing environment built on alan9.
-- Building [M3](https://github.com/thinksmart-systems/m3): The research instrument for patient investors — local-first US equity lakehouse, deterministic SEC EDGAR XBRL accounting in Rust, and adversarial research on macOS.
+- Building [Slowpage](https://github.com/thinksmart-systems/slowpage), [Alan](https://github.com/thinksmart-systems/alan), and [M3](https://github.com/thinksmart-systems/m3)
 - Improving agent workflows around `Human Defines → Agent Executes → Human Owns`
 - Writing and sharing ideas at [realmorrisliu.com](https://realmorrisliu.com)
 
